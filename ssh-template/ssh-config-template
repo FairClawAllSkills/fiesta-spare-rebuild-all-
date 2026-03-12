@@ -1,0 +1,13 @@
+# Primary GitHub account (ironiclawdoctor-design)
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github_fiesta
+    IdentitiesOnly yes
+
+# Failover GitHub account
+Host github-failover
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github_failover
+    IdentitiesOnly yes
